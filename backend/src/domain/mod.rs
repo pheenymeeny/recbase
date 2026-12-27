@@ -1,6 +1,3 @@
-pub mod enums;
-pub mod types;
-
 pub mod access_token;
 pub mod branch;
 pub mod collaborator;
