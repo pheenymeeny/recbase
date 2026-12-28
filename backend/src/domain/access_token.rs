@@ -6,7 +6,7 @@ struct AccessToken {
     user_id: RecId,
     token_hash: String,
     last_used_at: SystemTime,
-    expires_at: SystemTime,
+    expires_at: Option<SystemTime>,
+    revoked_at: Option<SystemTime>,
     created_at: SystemTime,
-    updated_at: SystemTime
 }
