@@ -1,7 +1,9 @@
 mod domain;
 mod validators;
-mod types;
+pub mod types;
+mod enums;
 
 fn main() {
     println!("Hello, world!");
+    
 }
