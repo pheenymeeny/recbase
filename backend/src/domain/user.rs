@@ -13,5 +13,5 @@ struct User {
     locked_until: Option<SystemTime>,
     last_active: SystemTime,
     created_at: SystemTime,
-    updated_at: SystemTime,
+    updated_at: SystemTime
 }
