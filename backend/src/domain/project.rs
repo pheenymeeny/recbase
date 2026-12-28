@@ -6,7 +6,7 @@ struct Project {
     id: RecId,
     owner_id: RecId,
     name: String,
-    description: String,
+    description: Option<String>,
     visibility: Visibility,
     default_branch: String,
     size_bytes: i64,
