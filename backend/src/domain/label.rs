@@ -1,5 +1,4 @@
 use crate::types::RecId;
-use std::time::SystemTime;
 
 struct Label {
     id: RecId,
